@@ -16,6 +16,8 @@ I press a hotkey and it appears. I talk to it or type, it does things on my PC, 
 
 > **This is a showcase repo.** The source code is private. Here you'll find what Uxie is, what it can do and how it's built.
 
+![Uxie's glass HUD with the robot in the middle, now playing, battery, news and PC health cards](media/screenshot-hud.jpg)
+
 ## What it can do
 
 - **Talk and listen.** Speak to it with the laptop mic and it answers out loud with a custom voice.
